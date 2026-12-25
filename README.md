@@ -2,7 +2,7 @@
 
 Software builder based in Germany · **TR / DE (C1) / EN**
 
-Focused on **sports data & analytics**, **Linux desktop tools**, and **practical automation / AI-assisted engineering**.
+Focused on **sports data & web apps**, **Linux desktop tools**, and **practical automation / AI-assisted engineering**.
 
 ---
 
@@ -10,10 +10,15 @@ Focused on **sports data & analytics**, **Linux desktop tools**, and **practical
 
 <table>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h4><a href="https://github.com/fluffydisk/goal-illusion">Goal Illusion</a> · <a href="https://fluffydisk.github.io/goal-illusion/">Live Demo</a></h4>
       <p>Shot-based xG and match outcome probability analyzer for Süper Lig, Bundesliga, and Europe's top 6 leagues. Explores whether the final score reflects the actual game on the pitch — no login or API key required.</p>
       <p><code>Python</code> <code>JavaScript</code> <code>Data Viz</code> <code>GitHub Actions</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://hoopknowledge.com">HoopKnowledge</a> · <a href="https://hoopknowledge.com">Live Site</a></h4>
+      <p>Multi-mode NBA trivia and player-guessing web app featuring real-time 1v1 multiplayer lobbies, Time Attack, Crossover, and Who Am I? modes powered by a custom Python NBA data pipeline.</p>
+      <p><code>JavaScript</code> <code>Node.js</code> <code>Socket.IO</code> <code>Firebase</code> <code>Python</code></p>
     </td>
   </tr>
   <tr>
@@ -37,6 +42,7 @@ Focused on **sports data & analytics**, **Linux desktop tools**, and **practical
 <p>
   <img src="https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
   <img src="https://img.shields.io/badge/C%20%2F%20C++-18181B?style=flat-square&logo=cplusplus&logoColor=white" alt="C/C++" />
   <img src="https://img.shields.io/badge/Java-18181B?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Arch%20Linux-18181B?style=flat-square&logo=archlinux&logoColor=1793D1" alt="Arch Linux" />
