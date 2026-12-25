@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=190&section=header&text=%C3%96mer%20Faruk%20Bozkurt&fontSize=42&fontColor=f0f6fc&fontAlignY=38&desc=Software%20Builder%20in%20Germany%20%C2%B7%20TR%20%2F%20DE%20(C1)%20%2F%20EN&descAlignY=60&descSize=16&animation=fadeIn" alt="Header Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=190&section=header&text=%C3%96mer%20Faruk%20Bozkurt&fontSize=42&fontColor=f0f6fc&fontAlignY=38&desc=Software%20Builder%20in%20Germany%20%C2%B7%20TR%20%2F%20DE%20%2F%20EN&descAlignY=60&descSize=16&animation=fadeIn" alt="Header Banner" />
 
   <a href="https://fluffydisk.github.io/goal-illusion/">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Sports+Data+%26+xG+Analytics;Linux+Desktop+%26+Open-Source+Tools;Automation+%26+AI-Assisted+Engineering" alt="Typing SVG" />
@@ -39,18 +39,16 @@
 
 ---
 
-### Tech Stack
+### Open-Source Contributions
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,nodejs,c,cpp,java,kotlin,rust,linux,arch,firebase,githubactions&theme=dark" alt="Tech Stack" />
-</div>
+- **[orkunisitmak/banana-studio](https://github.com/orkunisitmak/banana-studio)** — **[17 merged PRs](https://github.com/orkunisitmak/banana-studio/pulls?q=is%3Apr+author%3Afluffydisk+is%3Amerged)**: bug fixes and reliability improvements across desktop search, gallery pagination, YouTube cache & thumbnail handling, media/audio persistence, and concurrent job isolation.
 
 ---
 
 ### GitHub Activity
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=fluffydisk&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=fluffydisk&theme=github-dark-blue&hide_border=true&background=0D1117&hide_current_streak=true&hide_longest_streak=true" alt="GitHub Total Contributions" />
 </div>
 
 <br/>
