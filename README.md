@@ -48,7 +48,7 @@
 ### GitHub Activity
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=fluffydisk&theme=github-dark-blue&hide_border=true&background=0D1117&hide_current_streak=true&hide_longest_streak=true" alt="GitHub Total Contributions" />
+  <img src="https://raw.githubusercontent.com/fluffydisk/fluffydisk/main/assets/total-contributions.svg" alt="GitHub Total Contributions" />
 </div>
 
 <br/>
