@@ -10,22 +10,17 @@ Focused on **sports data & analytics**, **Linux desktop tools**, and **practical
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h4><a href="https://github.com/fluffydisk/goal-illusion">Goal Illusion</a> · <a href="https://fluffydisk.github.io/goal-illusion/">Live Demo</a></h4>
       <p>Shot-based xG and match outcome probability analyzer for Süper Lig, Bundesliga, and Europe's top 6 leagues. Explores whether the final score reflects the actual game on the pitch — no login or API key required.</p>
       <p><code>Python</code> <code>JavaScript</code> <code>Data Viz</code> <code>GitHub Actions</code></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/fluffydisk/airdrop-linux">airdrop-linux</a></h4>
       <p>Open-source local network file sharing between Linux (Arch/Omarchy) and Android devices, featuring Quick Share / Nearby Share discovery and ongoing Rust, Flatpak, and Android client development.</p>
       <p><code>JavaScript</code> <code>Rust</code> <code>Flatpak</code> <code>Android</code> <code>Linux</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/fluffydisk/orbit-timer">orbit-timer</a></h4>
-      <p>Lightweight offline circular countdown timer built for Ubuntu and Omarchy Linux with a minimal native desktop footprint.</p>
-      <p><code>C</code> <code>Linux Desktop</code></p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/fluffydisk/friends-only-instagram">friends-only-instagram</a></h4>
