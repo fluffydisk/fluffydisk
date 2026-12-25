@@ -16,7 +16,7 @@ Focused on **sports data & web apps**, **Linux desktop tools**, and **practical 
       <p><code>Python</code> <code>JavaScript</code> <code>Data Viz</code> <code>GitHub Actions</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://hoopknowledge.com">HoopKnowledge</a> · <a href="https://hoopknowledge.com">Live Site</a></h4>
+      <h4><a href="https://github.com/fluffydisk/nba-game">HoopKnowledge</a> · <a href="https://hoopknowledge.com">Live Site</a></h4>
       <p>Multi-mode NBA trivia and player-guessing web app featuring real-time 1v1 multiplayer lobbies, Time Attack, Crossover, and Who Am I? modes powered by a custom Python NBA data pipeline.</p>
       <p><code>JavaScript</code> <code>Node.js</code> <code>Socket.IO</code> <code>Firebase</code> <code>Python</code></p>
     </td>
